@@ -13,7 +13,7 @@ This is my repository for Advent of Code, some daily programming challenges duri
 
 > **Note:** All solutions in this repository are written **100% without AI / LLMs**. Using AI would completely defeat the purpose and fun of problem-solving
 
-For 2026, I'm doing the whole thing in **full Kotlin**, 100% without AI (a bit late due to exams).
+For 2026, I'm doing the whole thing in **full Kotlin** (a bit late due to exams).
 
 For 2025, the challenge is with [killianmathias](https://github.com/killianmathias) to use a different language every day! (A bit late due to exams).
 
@@ -21,20 +21,20 @@ In 2024, I completed the first few days.
 
 ## 2026 : Full Kotlin
 
-|                    Day                     |                        Language                        | Part 1 | Part 2 |          Solution           |
-| :----------------------------------------: | :----------------------------------------------------: | :----: | :----: | :-------------------------: |
+|                    Day                     |                       Language                        | Part 1 | Part 2 |           Solution           |
+| :----------------------------------------: | :---------------------------------------------------: | :----: | :----: | :--------------------------: |
 | [01](https://adventofcode.com/2026/day/1)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./2026/src/day01) |
-| [02](https://adventofcode.com/2026/day/2)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [03](https://adventofcode.com/2026/day/3)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [04](https://adventofcode.com/2026/day/4)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [05](https://adventofcode.com/2026/day/5)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [06](https://adventofcode.com/2026/day/6)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [07](https://adventofcode.com/2026/day/7)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [08](https://adventofcode.com/2026/day/8)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [09](https://adventofcode.com/2026/day/9)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [10](https://adventofcode.com/2026/day/10) | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [11](https://adventofcode.com/2026/day/11) | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
-| [12](https://adventofcode.com/2026/day/12) | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                             |
+| [02](https://adventofcode.com/2026/day/2)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./2026/src/day02) |
+| [03](https://adventofcode.com/2026/day/3)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [04](https://adventofcode.com/2026/day/4)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [05](https://adventofcode.com/2026/day/5)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [06](https://adventofcode.com/2026/day/6)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [07](https://adventofcode.com/2026/day/7)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [08](https://adventofcode.com/2026/day/8)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [09](https://adventofcode.com/2026/day/9)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [10](https://adventofcode.com/2026/day/10) | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [11](https://adventofcode.com/2026/day/11) | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [12](https://adventofcode.com/2026/day/12) | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
 
 ## 2025 : One day one language
 
