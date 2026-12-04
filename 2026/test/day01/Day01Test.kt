@@ -6,7 +6,7 @@ import utils.readInputInt
 
 class Day01Test {
     @Test
-    fun example1() {
+    fun part1() {
         assertEquals(186276, part1(readInputInt("test/day01/inputs/example.txt")))
     }
 
