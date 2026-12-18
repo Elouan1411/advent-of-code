@@ -8,7 +8,7 @@
 | [02](https://adventofcode.com/2026/day/2)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./src/day02) |
 | [03](https://adventofcode.com/2026/day/3)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./src/day03) |
 | [04](https://adventofcode.com/2026/day/4)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./src/day04) |
-| [05](https://adventofcode.com/2026/day/5)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                         |
+| [05](https://adventofcode.com/2026/day/5)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./src/day05) |
 | [06](https://adventofcode.com/2026/day/6)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                         |
 | [07](https://adventofcode.com/2026/day/7)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                         |
 | [08](https://adventofcode.com/2026/day/8)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                         |
