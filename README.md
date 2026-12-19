@@ -28,7 +28,7 @@ In 2024, I completed the first few days.
 | [03](https://adventofcode.com/2026/day/3)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./2026/src/day03) |
 | [04](https://adventofcode.com/2026/day/4)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./2026/src/day04) |
 | [05](https://adventofcode.com/2026/day/5)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./2026/src/day05) |
-| [06](https://adventofcode.com/2026/day/6)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
+| [06](https://adventofcode.com/2026/day/6)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   ✅   |   ✅   | [Solution](./2026/src/day06) |
 | [07](https://adventofcode.com/2026/day/7)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
 | [08](https://adventofcode.com/2026/day/8)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
 | [09](https://adventofcode.com/2026/day/9)  | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF) |   🕘   |   🕘   |                              |
